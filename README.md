@@ -1,0 +1,2 @@
+# USD
+npmistall-g@moon
